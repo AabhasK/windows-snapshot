@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Window Snapshot tabs",
+  "version": "1.0",
+  "description": "Tells the Window Snapshot app which tabs are open in each window. Nothing leaves this PC.",
+  "permissions": [
+    "tabs",
+    "nativeMessaging"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAvOv1og3QeuH6THXNorPC4qyAf5YL6BteR5eX55GfYZ5Nq4/bRKNU1C71MGdgoCoB1XO0rkD1JLpub/arm2j/BSEwdw6xcVbYzndOVC66tKLhPmB96WWM2QIPUApPWWXJdeWAhbI4OM3Huit2eecyaFRBnsFBzqK5w8MvYi4fN/9bDQxbUNFvXV267u8A2rTraX7C20McsKGpWS1Av3llxobwIW5UyVlD5zGGkuAOdRsdJcfb7uRzMBQGfehRYeOctZ42KR1s8J2IgA8sa2oPGBep3oCtHX2zceDopvThtIRfOVKgxv1YEc2M1ie/KnDLAyoR0UX63F0M8gul3UYPvQIDAQAB"
+}
