@@ -3,6 +3,12 @@
   "name": "Window Snapshot tabs",
   "version": "1.0",
   "description": "Tells the Window Snapshot app which tabs are open in each window. Nothing leaves this PC.",
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
   "permissions": [
     "tabs",
     "nativeMessaging"
